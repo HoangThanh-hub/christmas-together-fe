@@ -1,0 +1,95 @@
+.guide-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background-color: rgba(4, 9, 20, 0.6);
+  backdrop-filter: blur(4px);
+}
+
+.guide-sheet {
+  width: 100%;
+  max-height: 75dvh;
+  overflow-y: auto;
+  padding: var(--space-md) var(--space-lg) calc(var(--space-lg) + var(--safe-bottom));
+  background-color: var(--color-bg-secondary);
+  border-top: 1px solid var(--color-border);
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  color: var(--color-text-primary);
+}
+
+.guide-sheet__handle {
+  width: 40px;
+  height: 4px;
+  margin: 0 auto var(--space-md);
+  border-radius: var(--radius-full);
+  background-color: var(--color-text-muted);
+  opacity: 0.5;
+}
+
+.guide-sheet__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-md);
+}
+
+.guide-sheet__title {
+  font-size: var(--font-size-lg);
+  color: var(--color-accent-gold);
+}
+
+.guide-sheet__close {
+  min-width: 44px;
+  min-height: 36px;
+  padding: 0 var(--space-sm);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-surface);
+  font-size: var(--font-size-sm);
+}
+
+.guide-sheet__close:hover {
+  background-color: var(--color-surface-hover);
+}
+
+.guide-sheet__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  list-style: none;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+}
+
+.guide-sheet__item {
+  padding: var(--space-sm) var(--space-md);
+  background-color: var(--color-surface);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+}
+
+.guide-sheet__item strong {
+  display: block;
+  color: var(--color-text-primary);
+  margin-bottom: 2px;
+}
+
+@media (min-width: 768px) {
+  .guide-backdrop {
+    align-items: center;
+    padding: var(--space-lg);
+  }
+
+  .guide-sheet {
+    max-width: 480px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-lg);
+  }
+
+  .guide-sheet__handle {
+    display: none;
+  }
+}

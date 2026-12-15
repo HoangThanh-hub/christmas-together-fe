@@ -1,0 +1,104 @@
+.top-navbar {
+  position: relative;
+  z-index: var(--z-overlay);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  margin: calc(var(--space-sm) + var(--safe-top)) var(--space-md) 0;
+  padding: var(--space-sm) var(--space-md);
+  background-color: var(--color-bg-overlay);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  backdrop-filter: blur(12px);
+  pointer-events: auto;
+}
+
+.top-navbar__brand {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.top-navbar__title {
+  font-size: var(--font-size-base);
+  font-weight: 700;
+  color: var(--color-accent-gold);
+  line-height: 1.2;
+}
+
+.top-navbar__subtitle {
+  display: none;
+  font-size: 0.78rem;
+  color: var(--color-text-secondary);
+}
+
+.top-navbar__nav {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.top-navbar__link {
+  display: none;
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.top-navbar__link:hover {
+  background-color: var(--color-surface-hover);
+  color: var(--color-text-primary);
+}
+
+.top-navbar__link--active {
+  background-color: rgba(245, 185, 66, 0.16);
+  color: var(--color-accent-gold);
+  font-weight: 600;
+}
+
+.top-navbar__guide-btn {
+  min-width: 44px;
+  min-height: 36px;
+  padding: 0 var(--space-sm);
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-primary);
+  transition: background-color 0.2s ease;
+}
+
+.top-navbar__guide-btn:hover {
+  background-color: var(--color-surface-hover);
+}
+
+@media (min-width: 768px) {
+  .top-navbar {
+    margin: calc(var(--space-md) + var(--safe-top)) var(--space-lg) 0;
+    padding: var(--space-sm) var(--space-lg);
+  }
+
+  .top-navbar__title {
+    font-size: var(--font-size-lg);
+  }
+
+  .top-navbar__subtitle {
+    display: block;
+  }
+}
+
+@media (min-width: 1024px) {
+  .top-navbar {
+    max-width: 1200px;
+    width: calc(100% - var(--space-xl) * 2);
+    margin: var(--space-md) auto 0;
+  }
+
+  .top-navbar__link {
+    display: inline-flex;
+    align-items: center;
+  }
+}
