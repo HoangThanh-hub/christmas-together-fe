@@ -39,7 +39,8 @@ export function HomePage() {
         <div className="home-page__model-banner" role="status">
           <strong>Chưa có mô hình cây thông 3D (.glb)</strong>
           <span>
-            Đặt tệp mô hình chất lượng cao vào <code>public/models/christmas-tree.glb</code> để hiển thị.
+            Đặt tệp mô hình chất lượng cao vào{" "}
+            <code>public/models/christmas-tree.glb</code> để hiển thị.
           </span>
         </div>
       )}
